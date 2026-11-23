@@ -1,6 +1,6 @@
 cask "presspeech" do
-  version "0.3.11"
-  sha256 "9b7614a47d1495aa15d2aeb38304e3e78cbf763d72ab293aef35ff900e54f452"
+  version "0.3.12"
+  sha256 "ed00b6494851446516e393456c980061174c7b53add62c029669a2ccdc575a17"
 
   url "https://github.com/rcourtman/presspeech/releases/download/v#{version}/Presspeech.zip"
   name "Presspeech"
